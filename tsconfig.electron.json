@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "rootDir": "./electron",
+    "outDir": "./dist-electron",
+    "strict": true,
+    "esModuleInterop": true,
+    "types": ["node"]
+  },
+  "include": [
+    "electron/**/*.ts",
+    "electron/**/*.cts"
+],
+}
